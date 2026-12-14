@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>URL Query Parameters Logger</title>
+</head>
+<body>
+  <h1>URL Query Parameters Logger</h1>
+  <p>Open Developer Tools (<strong>F12</strong> or <strong>Cmd+Option+I</strong>) and check the <strong>Console</strong> tab.</p>
+  <p>Example: <code>?game=gbl&amp;season=10&amp;win=true</code></p>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+
+    if ([...params.keys()].length === 0) {
+      console.log("No URL query parameters found.");
+    } else {
+      let index = 0;
+      for (const [key, value] of params.entries()) {
+        index += 1;
+        console.log(`Param ${index}: ${key} = ${value}`);
+      }
+    }
+  </script>
+</body>
+</html>
