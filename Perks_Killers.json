@@ -1,0 +1,797 @@
+[
+  {
+    "blood_point_cost": 0,
+    "name": "DISCORDANCE",
+    "description": "You can sense where others are gathered.",
+    "action": "When a Survivor enters the same space as another Survivor, gain a BP for each Survivor and Killer in that space.",
+    "player": "Killer",
+    "user": "THE LEGION",
+    "order": 1,
+    "type": "THE LEGION PERK"
+  },
+  {
+    "blood_point_cost": 2,
+    "name": "BLOOD ECHO",
+    "description": "The agony of one is inflicted on other.",
+    "action": "After you sacrifice a Survivor, a Survivor in a connected space becomes wounded.",
+    "player": "Killer",
+    "user": "THE ONI",
+    "order": 0,
+    "type": "THE ONI PERK"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "BRUTAL STRENGTH",
+    "description": "Your great strength allows you to shred through your prey's defenses.",
+    "action": "After you attack a healthy Survivor, move them along any path. If you move them through a pallet or breakable wall, destroy the pallet or breakable wall.",
+    "player": "Killer",
+    "user": "THE TRAPPER",
+    "order": 0,
+    "type": "THE TRAPPER PERK"
+  },
+  {
+    "blood_point_cost": 2,
+    "name": "SHADOWBORN",
+    "description": "You have keen vision in the darkness of the night.",
+    "action": "At the end of the planning phase, place a third movement card. (This will allow you to take a third turn.) You cannot take Killer bonus turns this round.",
+    "player": "Killer",
+    "user": "THE WRAITH",
+    "order": 0,
+    "type": "THE WRAITH PERK"
+  },
+  {
+    "blood_point_cost": 0,
+    "name": "LIGHTBORN",
+    "description": "Unlike other beasts of The Fog, you have adapted to light.",
+    "action": "At the end of the planning phase, reveal one of your set movement cards and gain a BP.",
+    "player": "Killer",
+    "user": "THE HILLBILLY",
+    "order": 0,
+    "type": "THE HILLBILLY PERK"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "STRIDOR",
+    "description": "You are acutely sensitive to the breathing of your prey.",
+    "action": "At the start of the planning phase, choose a wounded Survivor. They must play their movement card face up before you or any other Survivor.",
+    "player": "Killer",
+    "user": "THE NURSE",
+    "order": 0,
+    "type": "THE NURSE PERK"
+  },
+  {
+    "blood_point_cost": 3,
+    "name": "THE THIRD SEAL",
+    "description": "Your dark power smothers the Survivor's senses.",
+    "action": "At the start of the planning phase, discard a movement card. During this turn, copies of that movement card used by Survivors do not move them. (If they do not move, they cannot interact.)",
+    "player": "Killer",
+    "user": "THE HAG",
+    "order": 0,
+    "type": "THE HAG PERK"
+  },
+  {
+    "blood_point_cost": 0,
+    "name": "MONITOR & ABUSE",
+    "description": "Meticulous is your approach, terrifying is your application.",
+    "action": "At the end of cleanup, if there are no sacrificed Survivors, gain a BP.",
+    "player": "Killer",
+    "user": "THE DOCTOR",
+    "order": 0,
+    "type": "THE DOCTOR PERK"
+  },
+  {
+    "blood_point_cost": 2,
+    "name": "HUNTRESS' LULLABY",
+    "description": "You hum an irresistible song of dread which muddles your prey's attention.",
+    "action": "When a Survivor would move with their movement card, discard a copy of that movement card to prevent that move. They may still interact.",
+    "player": "Killer",
+    "user": "THE HUNTRESS",
+    "order": 0,
+    "type": "THE HUNTRESS PERK"
+  },
+  {
+    "blood_point_cost": 2,
+    "name": "COULROPHOBIA",
+    "description": "Your gaze inspires fear in those who meet it.",
+    "action": "When a Survivor would move into your space, prevent that move. The Survivor cannot interact during this turn.",
+    "player": "Killer",
+    "user": "THE CLOWN",
+    "order": 0,
+    "type": "THE CLOWN PERK"
+  },
+  {
+    "blood_point_cost": 2,
+    "name": "RANCOR",
+    "description": "The Entity's wrath grants you unnatural strength.",
+    "action": "When you move, a wounded Survivor in your space moves with you.",
+    "player": "Killer",
+    "user": "THE SPIRIT",
+    "order": 0,
+    "type": "THE SPIRIT PERK"
+  },
+  {
+    "blood_point_cost": 0,
+    "name": "MAD GRIT",
+    "description": "You aren't distracted by a struggling load.",
+    "action": "While attempting to sacrifice a Survivor, when you enter a space with another Survivor, wound that Survivor.",
+    "player": "Killer",
+    "user": "THE LEGION",
+    "order": 0,
+    "type": "THE LEGION PERK"
+  },
+  {
+    "blood_point_cost": 2,
+    "name": "DARK DEVOTION",
+    "description": "The display of your powers creates a whirlwind of panic that spreads throughout the land.",
+    "action": "At the start of cleanup, move a Survivor in your space or a connected space along any path.",
+    "player": "Killer",
+    "user": "THE PLAGUE",
+    "order": 0,
+    "type": "THE PLAGUE PERK"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "GEARHEAD",
+    "description": "You've got an ear for well-oiled gears.",
+    "action": "After you damage a generator, interact again in your space.",
+    "player": "Killer",
+    "user": "THE DEATHSLINGER",
+    "order": 0,
+    "type": "THE DEATHSLINGER PERK"
+  },
+  {
+    "blood_point_cost": 0,
+    "name": "BLOOD FAVOUR",
+    "description": "Gain The Entity's favor when blood is spilled.",
+    "action": "At the start of cleanup, if all Survivors are wounded and no Survivors are sacrificed, gain a sacrifice progress.",
+    "player": "Killer",
+    "user": "THE BLIGHT",
+    "order": 0,
+    "type": "THE BLIGHT PERK"
+  },
+  {
+    "blood_point_cost": 2,
+    "name": "COUP DE GRACE",
+    "description": "As the end nears, you go in for the kill.",
+    "action": "At the end of your turn, take a Killer bonus turn. Instead of playing a new card, reuse the movement card from your last Killer turn. (You can only take one Killer bonus turn per round.)",
+    "player": "Killer",
+    "user": "THE TWINS",
+    "order": 0,
+    "type": "THE TWINS PERK"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "NO WAY OUT",
+    "description": "You're not going to let just anyone into the VIP room.",
+    "action": "When a Survivor with fewer BP than you would interact with a generator or the exit gates, prevent that interaction.",
+    "player": "Killer",
+    "user": "THE TRICKSTER",
+    "order": 0,
+    "type": "THE TRICKSTER PERK"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "MACHINE LEARNING",
+    "description": "Free from your shackles, you are born anew and prepared to eliminate your creators.",
+    "action": "When a generator is completed, draw 2 perk cards from the Killer perk deck. Keep one and discard the other. You can now use that perk.",
+    "player": "Killer",
+    "user": "THE SINGULARITY",
+    "order": 0,
+    "type": "THE SINGULARITY PERK"
+  },
+  {
+    "blood_point_cost": 2,
+    "name": "GAME AFOOT",
+    "description": "First you pick your prey, then you pick it apart.",
+    "action": "When you would attack a healthy Survivor during a Killer bonus turn, pick them up instead.",
+    "player": "Killer",
+    "user": "THE SKULL MERCHANT",
+    "order": 0,
+    "type": "THE SKULL MERCHANT PERK"
+  },
+  {
+    "blood_point_cost": 3,
+    "name": "UNBOUND",
+    "description": "Pain lingers in the air, an alluring aroma that excites the impulses.",
+    "action": "At the start of the planning phase, choose a movement card that you only have a single copy of. Take another copy of that card from outside of the game and add it to your hand.",
+    "player": "Killer",
+    "user": "THE UNKNOWN",
+    "order": 0,
+    "type": "THE UNKNOWN PERK"
+  },
+  {
+    "blood_point_cost": 3,
+    "name": "GRIM EMBRACE",
+    "description": "Your act of servitude to The Entity has not gone unnoticed.",
+    "action": "After a Survivor sabotages an occupied an occupied hook, place a BP from the supply on the saboteur's board. When that Survivor is sacrificed, remove all BP on their board. Gain a sacrifice progress for each BP removed this way.",
+    "player": "Killer",
+    "user": "THE ARTIST",
+    "order": 0,
+    "type": "THE ARTIST PERK"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "DARKNESS REVEALED",
+    "description": "In your presence, places once thought to be safe are perhaps the most dangerous.",
+    "action": "When you enter a space with an unoccupied locker, do not reveal a prop. Instead, flip that locker face-down to move again along any path before interacting (if you would interact).",
+    "player": "Killer",
+    "user": "THE DREDGE",
+    "order": 0,
+    "type": "THE DREDGE PERK"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "FACE THE DARKNESS",
+    "description": "You make an example of one of your victims, forcing their allies to become awed by your power.",
+    "action": "At the start of your turn, place a Guard onto your space or a connected space. You may remove an existing Guard to place it instead.",
+    "player": "Killer",
+    "user": "THE KNIGHT",
+    "order": 0,
+    "type": "THE KNIGHT PERK"
+  },
+  {
+    "blood_point_cost": 2,
+    "name": "ENDURING",
+    "description": "Let nothing stand in your way.",
+    "action": "When you would move along a path with a pallet, destroy the pallet and complete your turn as normal. You can still interact this turn.",
+    "player": "Killer",
+    "user": "THE HILLBILLY",
+    "order": 1,
+    "type": "THE HILLBILLY PERK"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "UNFORESEEN",
+    "description": "Terror takes many forms and whispers devastating lies in its victims' ears.",
+    "action": "When a generator is completed, move directly to that generator's space.",
+    "player": "Killer",
+    "user": "THE UNKNOWN",
+    "order": 2,
+    "type": "THE UNKNOWN PERK"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "CROWD CONTROL",
+    "description": "Those lesser than you must be properly herded.",
+    "action": "At the start of the planning phase, choose a Survivor. The Survivors may collectively spend 2 BP. Otherwise, you select what movement card the chosen Survivor will set from their hand for the turn.",
+    "player": "Killer",
+    "user": "THE TRICKSTER",
+    "order": 1,
+    "type": "THE TRICKSTER PERK"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "Bitter Murmur",
+    "description": "The bitter whispers of The Entity drive you forward.",
+    "action": "After you move along a one-way path or breakable wall, move again along any path before interacting.",
+    "player": "Killer",
+    "user": "GENERAL",
+    "order": 3
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "HAUNTED GROUND",
+    "description": "Trespassers in your home fill you with profane rage.",
+    "action": "After a Survivor reveals a prop, swap that prop with another revealed prop from the same category. Generators with progress, pallets on paths, occupied lockers, and occupied hooks can't be swapped.",
+    "player": "Killer",
+    "user": "THE SPIRIT",
+    "order": 1,
+    "type": "THE SPIRIT PERK"
+  },
+  {
+    "blood_point_cost": 2,
+    "name": "Thrill of the Hunt",
+    "description": "The false hope of Survivors fills you with excitement.",
+    "action": "When a Survivor leaves your space, move with them.",
+    "player": "Killer",
+    "user": "GENERAL",
+    "order": 3
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "CORRUPT INTERVENTION",
+    "description": "Your prayers invoke a dark power that meddles with the Survivors' chances of survival.",
+    "action": "At the start of the planning phase, place the Entity on a revealed generator in any space. It cannot be interacted with.",
+    "player": "Killer",
+    "user": "THE PLAGUE",
+    "order": 1,
+    "type": "THE PLAGUE PERK"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "DEAD MAN'S SWITCH",
+    "description": "Your machinations render escape impossible.",
+    "action": "After you sacrifice a Survivor, a generator or exit gate of your choice loses a progress.",
+    "player": "Killer",
+    "user": "THE DEATHSLINGER",
+    "order": 2,
+    "type": "THE DEATHSLINGER PERK"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "UNDONE",
+    "description": "Hope is the delusion that keeps its victims alive.",
+    "action": "When progress would be added to a generator in your space, one less progress is added instead (can be 0).",
+    "player": "Killer",
+    "user": "THE UNKNOWN",
+    "order": 1,
+    "type": "THE UNKNOWN PERK"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "AGITATION",
+    "description": "You get excited in anticipation of hooking your prey.",
+    "action": "After you attack a healthy Survivor, move along any path.",
+    "player": "Killer",
+    "user": "THE TRAPPER",
+    "order": 2,
+    "type": "THE TRAPPER PERK"
+  },
+  {
+    "blood_point_cost": 2,
+    "name": "DEVOUR HOPE",
+    "description": "The false hope of Survivors ignites your hunger.",
+    "action": "At the start of cleanup, if a generator was completed this round, take a Killer bonus turn. (You can only take one Killer bonus turn per round.)",
+    "player": "Killer",
+    "user": "THE HAG",
+    "order": 1,
+    "type": "THE HAG PERK"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "HUBRIS",
+    "description": "You show no mercy, especially to those foolish enough to resist.",
+    "action": "When a Survivor enters your space, they must spend a BP. If they cannot, that Survivor cannot interact this turn.",
+    "player": "Killer",
+    "user": "THE KNIGHT",
+    "order": 2,
+    "type": "THE KNIGHT PERK"
+  },
+  {
+    "blood_point_cost": 2,
+    "name": "OPPRESSION",
+    "description": "Life has been difficult for you, so you will make it difficult for others.",
+    "action": "When you damage a generator, remove a progress from up to 2 other generators anywhere on the game board.",
+    "player": "Killer",
+    "user": "THE TWINS",
+    "order": 2,
+    "type": "THE TWINS PERK"
+  },
+  {
+    "blood_point_cost": 3,
+    "name": "Jolt",
+    "description": "Your eerie presence charges the air and interferes with technology.",
+    "action": "After a Survivor rolls a \"1\" or a \"2\", treat that roll as a failure instead. You gain a BP as if they had rolled a failure.",
+    "player": "Killer",
+    "user": "GENERAL",
+    "order": 3
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "BAMBOOZLE",
+    "description": "The Entity's realm shifts and twists around you.",
+    "action": "At the start of the planning phase, place the Entity on a path without a pallet, breakable wall, or any other component. Players treat it as a breakable wall (you may pass through it freely).",
+    "player": "Killer",
+    "user": "THE CLOWN",
+    "order": 1,
+    "type": "THE CLOWN PERK"
+  },
+  {
+    "blood_point_cost": 2,
+    "name": "Insidious",
+    "description": "Unlocks your stealth ability.",
+    "action": "When you would attack a healthy Survivor, if you have not moved this turn, pick them up instead.",
+    "player": "Killer",
+    "user": "GENERAL",
+    "order": 3
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "Fearmonger",
+    "description": "Your distressing presence drains and weakens your prey.",
+    "action": "At the start of the planning phase, choose a Survivor in your space or a connected space. That Survivor cannot activate perks during this round.",
+    "player": "Killer",
+    "user": "GENERAL",
+    "order": 3
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "Whispers",
+    "description": "You have a rudimentary understanding of The Entity's voice.",
+    "action": "At the start of the planning phase, choose a Survivor. That Survivor either chooses to spend a BP, or place their movement card face up.",
+    "player": "Killer",
+    "user": "GENERAL",
+    "order": 3
+  },
+  {
+    "blood_point_cost": 2,
+    "name": "TERRITORIAL IMPERATIVE",
+    "description": "You are keenly aware of incursions into your territory.",
+    "action": "After interacting, use your Killer power. (You can only use your Killer power once per round.)",
+    "player": "Killer",
+    "user": "THE HUNTRESS",
+    "order": 2,
+    "type": "THE HUNTRESS PERK"
+  },
+  {
+    "blood_point_cost": 2,
+    "name": "NEMESIS",
+    "description": "You seek retribution on those who have wronged you.",
+    "action": "After a Survivor interacts with a pallet or locker in your space or a connected space, remove the pallet or locker.",
+    "player": "Killer",
+    "user": "THE ONI",
+    "order": 2,
+    "type": "THE ONI PERK"
+  },
+  {
+    "blood_point_cost": 0,
+    "name": "Spies from the Shadows",
+    "description": "The Entity's servants speak to you.",
+    "action": "When a crow is revealed, gain a BP.",
+    "player": "Killer",
+    "user": "GENERAL",
+    "order": 3
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "SEPTIC TOUCH",
+    "description": "The Land of the Shadows subsumes all. Healing only delays the inevitable.",
+    "action": "After a Survivor reveals a non-objective prop in your space or a connected space, remove that prop from the game board.",
+    "player": "Killer",
+    "user": "THE DREDGE",
+    "order": 2,
+    "type": "THE DREDGE PERK"
+  },
+  {
+    "blood_point_cost": 0,
+    "name": "TINKERER",
+    "description": "You are acutely aware of the smells and sounds of working engines.",
+    "action": "When a generator is completed, pick up and replace one of your set movement cards with a different card from your hand.",
+    "player": "Killer",
+    "user": "THE HILLBILLY",
+    "order": 2,
+    "type": "THE HILLBILLY PERK"
+  },
+  {
+    "blood_point_cost": 3,
+    "name": "PAIN RESONANCE",
+    "description": "Overwhelming pain reverberates outwards.",
+    "action": "As an interaction, interact with an unoccupied hook. A Survivor in a connected space becomes wounded.",
+    "player": "Killer",
+    "user": "THE ARTIST",
+    "order": 1,
+    "type": "THE ARTIST PERK"
+  },
+  {
+    "blood_point_cost": 0,
+    "name": "RETRIBUTION",
+    "description": "Those who cross you will be punished.",
+    "action": "When a Survivor attempts to cleanse a Hex Totem, they roll the danger die instead. On a success, you gain 2 BP.",
+    "player": "Killer",
+    "user": "THE DEATHSLINGER",
+    "order": 1,
+    "type": "THE DEATHSLINGER PERK"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "Sloppy Butcher",
+    "description": "You know where to hit to make them bleed.",
+    "action": "When a Survivor attempts to heal, they roll the danger die instead.",
+    "player": "Killer",
+    "user": "GENERAL",
+    "order": 3
+  },
+  {
+    "blood_point_cost": 2,
+    "name": "OVERCHARGE",
+    "description": "You are fuelled by your hate for progress.",
+    "action": "After you damage a generator, a Survivor in your space or a connected space becomes wounded.",
+    "player": "Killer",
+    "user": "THE DOCTOR",
+    "order": 1,
+    "type": "THE DOCTOR PERK"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "UNNERVING PRESENCE",
+    "description": "Your presence alone instills great fear.",
+    "action": "When a Survivor in your space or a connected space would perform a skill check, they roll the danger die instead.",
+    "player": "Killer",
+    "user": "THE TRAPPER",
+    "order": 1,
+    "type": "THE TRAPPER PERK"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "OVERWHELMING PRESENCE",
+    "description": "Your mere presence ignites panic among your prey.",
+    "action": "When a Survivor in your space or a connected space uses an item, they roll the danger die. On a failure, the item is discarded with no effect.",
+    "player": "Killer",
+    "user": "THE DOCTOR",
+    "order": 2,
+    "type": "THE DOCTOR PERK"
+  },
+  {
+    "blood_point_cost": 0,
+    "name": "HOARDER",
+    "description": "You protect what little you have.",
+    "action": "As an interaction, interact with a chest to remove it and gain 2 BP.",
+    "player": "Killer",
+    "user": "THE TWINS",
+    "order": 1,
+    "type": "THE TWINS PERK"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "DISSOLUTION",
+    "description": "Everything turns to dust. It is as inescapable as the coming of the night.",
+    "action": "At the start of the planning phase, place a BP from the supply on a path without any other component. Survivors that move along that path become wounded. Remove that BP from the board at the end of cleanup.",
+    "player": "Killer",
+    "user": "THE DREDGE",
+    "order": 1,
+    "type": "THE DREDGE PERK"
+  },
+  {
+    "blood_point_cost": 2,
+    "name": "STARSTRUCK",
+    "description": "Your unmatched showmanship dazzles all.",
+    "action": "When you would pick up a Survivor, move along any path and then pick up a different Survivor instead. (They do not need to be wounded.)",
+    "player": "Killer",
+    "user": "THE TRICKSTER",
+    "order": 2,
+    "type": "THE TRICKSTER PERK"
+  },
+  {
+    "blood_point_cost": 2,
+    "name": "ZANSHIN TACTICS",
+    "description": "You are mentally alert and aware of key points on the battlefield.",
+    "action": "At the start of your turn, discard a set movement card and replace it with a new one.",
+    "player": "Killer",
+    "user": "THE ONI",
+    "order": 1,
+    "type": "THE ONI PERK"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "BEAST OF PREY",
+    "description": "Your lust for a kill makes you totally unpredictable.",
+    "action": "At the start of the planning phase, move along any path.",
+    "player": "Killer",
+    "user": "THE HUNTRESS",
+    "order": 1,
+    "type": "THE HUNTRESS PERK"
+  },
+  {
+    "blood_point_cost": 2,
+    "name": "PREDATOR",
+    "description": "You possess an acute tracking ability.",
+    "action": "At the end of the planning phase, choose a Survivor. They discard their set movement card, then replace it with a new one.",
+    "player": "Killer",
+    "user": "THE WRAITH",
+    "order": 2,
+    "type": "THE WRAITH PERK"
+  },
+  {
+    "blood_point_cost": 2,
+    "name": "Distressing",
+    "description": "Your horrifying emanation strikes at a supernaturally long distance.",
+    "action": "After a Survivor moves into a space containing a locker, they interact with a locker.",
+    "player": "Killer",
+    "user": "GENERAL",
+    "order": 3
+  },
+  {
+    "blood_point_cost": 0,
+    "name": "SPIRIT FURY",
+    "description": "Each pallet you break magnifies the wrath of The Entity.",
+    "action": "After you break a pallet, gain 2 BP.",
+    "player": "Killer",
+    "user": "THE SPIRIT",
+    "order": 2,
+    "type": "THE SPIRIT PERK"
+  },
+  {
+    "blood_point_cost": 0,
+    "name": "A NURSE'S CALLING",
+    "description": "You are drawn to those in need of help.",
+    "action": "After a Survivor becomes healthy, gain 2 BP.",
+    "player": "Killer",
+    "user": "THE NURSE",
+    "order": 2,
+    "type": "THE NURSE PERK"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "RUIN",
+    "description": "Your presence bleeds into the environment, accelerating natural deterioration.",
+    "action": "At the start of the planning phase, remove a progress from a generator, as long as there are no Survivors in that generator's space.",
+    "player": "Killer",
+    "user": "THE HAG",
+    "order": 2,
+    "type": "THE HAG PERK"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "Iron Grasp",
+    "description": "Your powerful grasp on Survivors causes escape to be nearly impossible.",
+    "action": "After a Survivor rolls the dice during a sacrifice attempt, they re-roll all skill check dice.",
+    "player": "Killer",
+    "user": "GENERAL",
+    "order": 3
+  },
+  {
+    "blood_point_cost": 0,
+    "name": "No One Escapes Death",
+    "description": "A dark force drives you when your prey are on the verge of escaping.",
+    "action": "At the end of your turn, if the exit gates are powered up, take a Killer bonus turn. (You can only take one Killer bonus turn per round.)",
+    "player": "Killer",
+    "user": "GENERAL",
+    "order": 3
+  },
+  {
+    "blood_point_cost": 2,
+    "name": "Unrelenting",
+    "description": "A dark power motivates you to continue the hunt.",
+    "action": "After interacting with a Survivor in your space, interact with a different Survivor in your space.",
+    "player": "Killer",
+    "user": "GENERAL",
+    "order": 3
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "NOWHERE TO HIDE",
+    "description": "The machinations of the weak and craven draw your ire.",
+    "action": "When you search a locker, the Survivor in the locker must roll the danger die instead.",
+    "player": "Killer",
+    "user": "THE KNIGHT",
+    "order": 1,
+    "type": "THE KNIGHT PERK"
+  },
+  {
+    "blood_point_cost": 2,
+    "name": "Deerstalker",
+    "description": "You know how to track weakened prey.",
+    "action": "When a wounded Survivor leaves your space, they roll the danger die. On a failure, they remain in place and cannot interact this turn.",
+    "player": "Killer",
+    "user": "GENERAL",
+    "order": 3
+  },
+  {
+    "blood_point_cost": 2,
+    "name": "IRON MAIDEN",
+    "description": "When a hook is out of reach, you improvise.",
+    "action": "Before interacting, swap the positions of an unoccupied locker and an unoccupied hook anywhere on the game board.",
+    "player": "Killer",
+    "user": "THE LEGION",
+    "order": 2,
+    "type": "THE LEGION PERK"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "INFECTIOUS FRIGHT",
+    "description": "The cries of the unfaithful make your heart leap.",
+    "action": "After you attack a healthy Survivor, move a Survivor in a connected space along any path.",
+    "player": "Killer",
+    "user": "THE PLAGUE",
+    "order": 2,
+    "type": "THE PLAGUE PERK"
+  },
+  {
+    "blood_point_cost": 0,
+    "name": "BLOODHOUND",
+    "description": "Like a hound, you smell traces of blood at a great distance.",
+    "action": "After you sacrifice a Survivor, they lose a BP and you gain a BP. (You still gain BP, even if they do not have any to lose.)",
+    "player": "Killer",
+    "user": "THE WRAITH",
+    "order": 1,
+    "type": "THE WRAITH PERK"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "UNDYING",
+    "description": "The vile powers that flow throughout the trial coalesce around you.",
+    "action": "As an interaction, discard a movement card except 'Wait' to interact with a prop in a space connected by that card's path.",
+    "player": "Killer",
+    "user": "THE BLIGHT",
+    "order": 2,
+    "type": "THE BLIGHT PERK"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "Claustrophobia",
+    "description": "Your ties to the Entity manifest when your prey attempts to get away.",
+    "action": "After a Survivor successfully repairs a generator, place the Entity on any path. Survivors cannot move along that path.",
+    "player": "Killer",
+    "user": "GENERAL",
+    "order": 3
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "THANATOPHOBIA",
+    "description": "Their courage fades in the face of their undeniable mortality.",
+    "action": "When a wounded Survivor would perform a skill check, they roll the danger die instead.",
+    "player": "Killer",
+    "user": "THE NURSE",
+    "order": 1,
+    "type": "THE NURSE PERK"
+  },
+  {
+    "blood_point_cost": 0,
+    "name": "PENTIMENTO",
+    "description": "You reveal the true power of the Totems, hidden within their remains.",
+    "action": "After a Survivor successfully cleanses a Hex Totem, you gain 2 BP.",
+    "player": "Killer",
+    "user": "THE ARTIST",
+    "order": 2,
+    "type": "THE ARTIST PERK"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "THWACK!",
+    "description": "Your prey is terrified by your relentless pursuit.",
+    "action": "After you reveal a survival or altruism prop, remove it.",
+    "player": "Killer",
+    "user": "THE SKULL MERCHANT",
+    "order": 2,
+    "type": "THE SKULL MERCHANT PERK"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "DRAGON'S GRIP",
+    "description": "Your supernatural strength cascades through their bones.",
+    "action": "When you damage a generator, discard up to 2 movement cards. Each Survivor in a space connected to that generator by either card's path either spends a BP or becomes wounded.",
+    "player": "Killer",
+    "user": "THE BLIGHT",
+    "order": 1,
+    "type": "THE BLIGHT PERK"
+  },
+  {
+    "blood_point_cost": 2,
+    "name": "FORCED HESITATION",
+    "description": "You have learnt the emotional weaknesses of the organics, and how to exploit them.",
+    "action": "At the end of the planning phase, discard 'Wait' from your hand. If you did, discard a Survivor's set movement card, then that Survivor may immediately interact in their current space.",
+    "player": "Killer",
+    "user": "THE SINGULARITY",
+    "order": 2,
+    "type": "THE SINGULARITY PERK"
+  },
+  {
+    "blood_point_cost": 0,
+    "name": "POP GOES THE WEASEL",
+    "description": "A deep bond with The Entity unlocks great strength.",
+    "action": "After wounding or sacrificing a Survivor, remove a crow, an unoccupied locker, or a chest in a connected space.",
+    "player": "Killer",
+    "user": "THE CLOWN",
+    "order": 2,
+    "type": "THE CLOWN PERK"
+  },
+  {
+    "blood_point_cost": 0,
+    "name": "Monstrous Shrine",
+    "description": "Your fervent care of the hooks has aroused The Entity's interest.",
+    "action": "After sacrificing a Survivor, if there are no other Survivors in your space, gain 2 BP.",
+    "player": "Killer",
+    "user": "GENERAL",
+    "order": 3
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "GENETIC LIMITS",
+    "description": "Around you, the limits of human life become readily apparent.",
+    "action": "At the end of the planning phase, choose a Survivor with a sacrifice progress on their board. For the rest of the round, they cannot use perks.",
+    "player": "Killer",
+    "user": "THE SINGULARITY",
+    "order": 1,
+    "type": "THE SINGULARITY PERK"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "LEVERAGE",
+    "description": "Kick your competitors when they're down. Never let them regain lost ground.",
+    "action": "At the start of the planning phase, choose a Survivor. That Survivor cannot become healthy this round.",
+    "player": "Killer",
+    "user": "THE SKULL MERCHANT",
+    "order": 1,
+    "type": "THE SKULL MERCHANT PERK"
+  }
+]

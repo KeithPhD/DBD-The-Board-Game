@@ -1,0 +1,952 @@
+[
+  {
+    "blood_point_cost": 1,
+    "name": "OPEN-HANDED",
+    "type": "ACE VISCONTI PERK",
+    "description": "Paying attention has kept you alive through the years.",
+    "action": "At the start of any Survivor turn, reveal one of the Killer's set movement cards.",
+    "user": "ACE VISCONTI",
+    "order": 0,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "ACE IN THE HOLE",
+    "type": "ACE VISCONTI PERK",
+    "description": "Lady Luck always seems to be throwing something good your way.",
+    "action": "Before you interact, swap a prop in your space with another from the same category in a connected space. Generators with progress, occupied lockers, and occupied hooks can't be swapped.",
+    "user": "ACE VISCONTI",
+    "order": 1,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 2,
+    "name": "UP THE ANTE",
+    "type": "ACE VISCONTI PERK",
+    "description": "All will be well in the end; you just know it.",
+    "action": "At the end of your turn, take a Survivor bonus turn. The Killer gains 2 BP.",
+    "user": "ACE VISCONTI",
+    "order": 2,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 0,
+    "name": "LITHE",
+    "type": "FENG MIN PERK",
+    "description": "Your agility grants a competitive edge over larger rivals.",
+    "action": "When you move over a pallet or out of a space with a pallet during your turn, move again along any other path before interacting (if you would interact).",
+    "user": "FENG MIN",
+    "order": 0,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "ALERT",
+    "type": "FENG MIN PERK",
+    "description": "Your acute senses are on high alert.",
+    "action": "When the Killer breaks a pallet, moves through a breakable wall, or damages a generator, move along any path.",
+    "user": "FENG MIN",
+    "order": 1,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 0,
+    "name": "TECHNICIAN",
+    "type": "FENG MIN PERK",
+    "description": "You are apt at handling machinery with the greatest care and precision.",
+    "action": "When you roll a failure while interacting with a generator, interact again. The second interaction must target a different prop or Survivor.",
+    "user": "FENG MIN",
+    "order": 2,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "CLAIRVOYANCE",
+    "type": "MIKAELA REID PERK",
+    "description": "There is an intrinsic energy in you that sees beyond your vision.",
+    "action": "At the start of the planning phase, reveal a prop anywhere on the game board.",
+    "user": "MIKAELA REID",
+    "order": 2,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 2,
+    "name": "FRIENDLY COMPETITION",
+    "type": "THALYTA LYRA PERK",
+    "description": "You revel in the community spirit of a competition, and inspire others to follow suit.",
+    "action": "After you interact with a generator, if another Survivor interacted with the same generator this round, add 1 progress to that generator.",
+    "user": "THALYTA LYRA",
+    "order": 1,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "CUT LOOSE",
+    "type": "THALYTA LYRA PERK",
+    "description": "You get in enough trouble, you know how to get out of it.",
+    "action": "When you reveal 'Vault' (Yellow) as your set movement card, treat it as 'Sneak', 'Crouch', or 'Sprint' instead.",
+    "user": "THALYTA LYRA",
+    "order": 2,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 0,
+    "name": "SMASH HIT",
+    "type": "YUN-JIN LEE PERK",
+    "description": "When your rival makes a mistake, you seize the opportunity.",
+    "action": "When the Killer breaks a pallet, moves through a breakable wall, or damages a generator, gain a BP.",
+    "user": "YUN-JIN LEE",
+    "order": 1,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "SELF-PRESERVATION",
+    "type": "YUN-JIN LEE PERK",
+    "description": "Life is unforgiving. Sometimes it's best to keep your head down.",
+    "action": "After the turn when another Survivor is wounded or sacrificed, interact with a locker in your space.",
+    "user": "YUN-JIN LEE",
+    "order": 2,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 0,
+    "name": "BLOOD RUSH",
+    "type": "RENATO LYRA PERK",
+    "description": "Your mind and body are honed for great feats, allowing you to push through with extra effort when necessary.",
+    "action": "At the end of your turn, if there is no sacrifice progress on your board, take a Survivor bonus turn. Add a sacrifice progress to your board.",
+    "user": "RENATO LYRA",
+    "order": 2,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 2,
+    "name": "BACKGROUND PLAYER",
+    "type": "RENATO LYRA PERK",
+    "description": "You are not usually the centre of attention and in some cases, this can be a good thing.",
+    "action": "At the end of your turn, if there is a sacrificed Survivor, take a Survivor bonus turn.",
+    "user": "RENATO LYRA",
+    "order": 1,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "QUICK & QUIET",
+    "type": "MEG THOMAS PERK",
+    "description": "You make less noise when running and hiding.",
+    "action": "When the Killer enters your space (before they interact), interact with a locker in your space.",
+    "user": "MEG THOMAS",
+    "order": 2,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "HEAD ON",
+    "type": "JANE ROMERO PERK",
+    "description": "When your mind is set, there better be no one standing in your way.",
+    "action": "After the Killer enters your space, remove a locker in your space to prevent the Killer from interacting this turn.",
+    "user": "JANE ROMERO",
+    "order": 2,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 0,
+    "name": "ANY MEANS NECESSARY",
+    "type": "YUI KIMURA PERK",
+    "description": "You'll go to any length to gain an advantage.",
+    "action": "At the end of your turn, if you are healthy, become wounded to take a Survivor bonus turn.",
+    "user": "YUI KIMURA",
+    "order": 2,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 4,
+    "name": "SLIPPERY MEAT",
+    "type": "SURVIVOR PERK",
+    "description": "You have developed an efficient way to get off hooks.",
+    "action": "At the start of the planning phase, if you are sacrificed, sabotage the hook you are on. You do not move or interact after this. (You can still set a card and take a normal turn after.)",
+    "user": "GENERAL",
+    "order": 3,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 2,
+    "name": "MADE FOR THIS",
+    "type": "GABRIEL SOMA PERK",
+    "description": "You were born to survive, and raised to adapt.",
+    "action": "When the Killer would pick you up (before rolling dice), add a sacrifice progress to the sacrifice track instead. You are not picked up.",
+    "user": "GABRIEL SOMA",
+    "order": 2,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 2,
+    "name": "BOIL OVER",
+    "type": "KATE DENSON PERK",
+    "description": "You are a battler and do everything to escape a foe's grasp.",
+    "action": "When you or another Survivor in your space is picked up, after the Killer decides how many dice to roll, the Survivor who was picked up may roll 4 skill dice instead of the number the Killer chose.",
+    "user": "KATE DENSON",
+    "order": 1,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "FOR THE PEOPLE",
+    "type": "ZARINA KASSIR PERK",
+    "description": "You risk life and injury for others.",
+    "action": "After you enter a space, if you are not wounded, become wounded to have another Survivor in your space become healthy or to add a progress to a generator (you can still interact this turn).",
+    "user": "ZARINA KASSIR",
+    "order": 1,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 2,
+    "name": "QUICK GAMBIT",
+    "type": "VITTORIO TOSCANO PERK",
+    "description": "When you have the Killer's attention, you know how to keep it.",
+    "action": "When you leave the Killer's space, the Killer moves with you.",
+    "user": "VITTORIO TOSCANO",
+    "order": 2,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 2,
+    "name": "LUCKY BREAK",
+    "type": "YUI KIMURA PERK",
+    "description": "You've had your share of scrapes and bruises, but luck is always on your side.",
+    "action": "After any Survivor rolls a great success, you become healthy.",
+    "user": "YUI KIMURA",
+    "order": 1,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 0,
+    "name": "CALM SPIRIT",
+    "type": "JAKE PARK PERK",
+    "description": "Animals seem to trust you as they often stay calm in your presence.",
+    "action": "As an interaction, move a crow in your space to any space on the game board.",
+    "user": "JAKE PARK",
+    "order": 1,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 2,
+    "name": "RESIDUAL MANIFEST",
+    "type": "HADDIE KAUR PERK",
+    "description": "A lifetime of chasing the darkness has taught you that the best disinfectant is light.",
+    "action": "When the Killer would interact in your space, discard an item to prevent that interaction.",
+    "user": "HADDIE KAUR",
+    "order": 1,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "INNER FOCUS",
+    "type": "HADDIE KAUR PERK",
+    "description": "You have honed your ability to see through the haze of the Ravage.",
+    "action": "When you would move with your card, instead roll two Skill Check dice and choose one. Move directly to the corresponding starting space on the board. (You then interact as normal).",
+    "user": "HADDIE KAUR",
+    "order": 2,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "SITUATIONAL AWARENESS",
+    "type": "SURVIVOR PERK",
+    "description": "You are aware of your surroundings and share the information with others.",
+    "action": "At the end of your turn, take a Survivor bonus turn. Discard this perk from play. (You can now access the perk it was covering).",
+    "user": "GENERAL",
+    "order": 3,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "WE'RE GONNA LIVE FOREVER",
+    "type": "DAVID KING PERK",
+    "description": "Your few friends deserve the best protection.",
+    "action": "When the Killer would leave your space, prevent that move. The Killer can still interact in your space.",
+    "user": "DAVID KING",
+    "order": 2,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 2,
+    "name": "WE'LL MAKE IT",
+    "type": "SURVIVOR PERK",
+    "description": "Helping others heightens your morale.",
+    "action": "After you successfully heal another Survivor, that Survivor takes a Survivor bonus turn.",
+    "user": "GENERAL",
+    "order": 3,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 2,
+    "name": "RESILIENCE",
+    "type": "SURVIVOR PERK",
+    "description": "You are motivated in dire situations.",
+    "action": "At the start of cleanup, if you were wounded this round, take a Survivor bonus turn.",
+    "user": "GENERAL",
+    "order": 3,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 2,
+    "name": "DEAD HARD",
+    "type": "DAVID KING PERK",
+    "description": "You can take a beating and keep on going.",
+    "action": "When another Survivor in your space would be sacrificed, roll the danger die. On a success, that Survivor moves along any path instead of being sacrificed.",
+    "user": "DAVID KING",
+    "order": 1,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "THIS IS NOT HAPPENING",
+    "type": "SURVIVOR PERK",
+    "description": "You perform at your best when you are under extreme stress.",
+    "action": "When performing a skill check, roll the danger die instead.",
+    "user": "GENERAL",
+    "order": 3,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "STREETWISE",
+    "type": "NEA KARLSSON PERK",
+    "description": "Long nights out taught you to do a lot with what you've got.",
+    "action": "After you interact with a chest, the chest is not removed.",
+    "user": "NEA KARLSSON",
+    "order": 2,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 2,
+    "name": "RENEWAL",
+    "type": "SURVIVOR PERK",
+    "description": "When things seem hopeless, you muster the strength to push through.",
+    "action": "At the end of any Survivor turn, if you successfully healed another Survivor or another Survivor successfully healed you, take a Survivor bonus turn.",
+    "user": "GENERAL",
+    "order": 3,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 2,
+    "name": "ADRENALINE",
+    "type": "MEG THOMAS PERK",
+    "description": "You are fuelled by unexpected energy when on the verge of escape.",
+    "action": "At the start of cleanup, if a generator was completed this round, take a Survivor bonus turn.",
+    "user": "MEG THOMAS",
+    "order": 1,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "SMALL GAME",
+    "type": "SURVIVOR PERK",
+    "description": "You have the undeniable capability to sense danger.",
+    "action": "After you successfully cleanse a Hex Totem, the Killer loses 2 BP.",
+    "user": "GENERAL",
+    "order": 3,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 0,
+    "name": "DECEPTION",
+    "type": "ELODIE RAKOTO PERK",
+    "description": "Your adventurous lifestyle requires moments of crafty misdirection.",
+    "action": "When you would move during your turn, remain in your space instead. You cannot interact this turn. Gain a BP.",
+    "user": "ELODIE RAKOTO",
+    "order": 2,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 0,
+    "name": "KINDRED",
+    "type": "SURVIVOR PERK",
+    "description": "Your bond with others helps you intuitively understand one another.",
+    "action": "After you sabotage a hook or the hook you are on is sabotaged by another Survivor, both you and the other Survivor (if there is one) gain a BP.",
+    "user": "GENERAL",
+    "order": 3,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "SELF-AWARE",
+    "type": "SURVIVOR PERK",
+    "description": "You know your weaknesses and refuse to hide from them.",
+    "action": "At the start of your turn, draw 4 Survivor perk cards and replace this perk with one of them. This perk and the unchosen perk cards are discarded.",
+    "user": "GENERAL",
+    "order": 3,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "PLUNDERER'S INSTINCT",
+    "type": "SURVIVOR PERK",
+    "description": "You always seem to find just what you need.",
+    "action": "When you would draw one item, draw three. Keep one and discard the other two.",
+    "user": "GENERAL",
+    "order": 3,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "KINSHIP",
+    "type": "SURVIVOR PERK",
+    "description": "The importance of friendship has given you strength.",
+    "action": "As an interaction, interact with another Survivor in your space or a connected space to have them take 1 Survivor bonus turn after this one. Discard this perk from play. (You can now access the perk it was covering).",
+    "user": "GENERAL",
+    "order": 3,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "LEADER",
+    "type": "DWIGHT FAIRFIELD PERK",
+    "description": "You're able to organize a team to cooperate more efficiently.",
+    "action": "When another Survivor in your space moves, move with them, OR; when you move, another Survivor in your space moves with you.",
+    "user": "DWIGHT FAIRFIELD",
+    "order": 1,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "DELIVERANCE",
+    "type": "ADAM FRANCIS PERK",
+    "description": "You are always on the lookout for ways to help others.",
+    "action": "After you sabotage an occupied hook or the hook you are on is sabotaged by another Survivor, either you or the other Survivor becomes healthy (your choice).",
+    "user": "ADAM FRANCIS",
+    "order": 2,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "SPINE CHILL",
+    "type": "SURVIVOR PERK",
+    "description": "An unnatural tingle warns you of impending doom.",
+    "action": "When the Killer enters your space, roll the danger die. On a success, move along any path.",
+    "user": "GENERAL",
+    "order": 3,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 0,
+    "name": "SABOTEUR",
+    "type": "JAKE PARK PERK",
+    "description": "Sometimes the best defense is a strong offense.",
+    "action": "After you sabotage a hook, either gain a BP OR spend 2 BP to take a Survivor bonus turn.",
+    "user": "JAKE PARK",
+    "order": 2,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 0,
+    "name": "EMPATHY",
+    "type": "CLAUDETTE MOREL PERK",
+    "description": "You can understand others intuitively, and this helps you ease their pain.",
+    "action": "At the start of your turn, you may take a BP from a willing Survivor, OR; you may give a BP to a willing Survivor.",
+    "user": "CLAUDETTE MOREL",
+    "order": 1,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 0,
+    "name": "OFF THE RECORD",
+    "type": "ZARINA KASSIR PERK",
+    "description": "You've learned that a quiet approach is sometimes best.",
+    "action": "When you or another Survivor in your space or a connected space rolls a failure, you gain a BP instead of the Killer.",
+    "user": "ZARINA KASSIR",
+    "order": 2,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 2,
+    "name": "INNER HEALING",
+    "type": "SURVIVOR PERK",
+    "description": "You look inwards and trust your instincts when you feel lost and alone.",
+    "action": "At the start of your turn, you become healthy. Discard this perk from play. (You can now access the perk it was covering).",
+    "user": "GENERAL",
+    "order": 3,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "SELF-CARE",
+    "type": "CLAUDETTE MOREL PERK",
+    "description": "You know a thing or two about first aid.",
+    "action": "At the start of your turn, roll the danger die. On a success, you become healthy.",
+    "user": "CLAUDETTE MOREL",
+    "order": 2,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "TROUBLESHOOTER",
+    "type": "GABRIEL SOMA PERK",
+    "description": "No amount of distraction will shake you from your primary task.",
+    "action": "After moving, move again along any other path, as long as the space you move into has a generator.",
+    "user": "GABRIEL SOMA",
+    "order": 1,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 0,
+    "name": "AFTERCARE",
+    "type": "JEFF JOHANSEN PERK",
+    "description": "One good deed can make all the difference.",
+    "action": "After you or another Survivor become healthy, sabotage an unoccupied hook anywhere on the game board.",
+    "user": "JEFF JOHANSEN",
+    "order": 1,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 0,
+    "name": "DANCE WITH ME",
+    "type": "KATE DENSON PERK",
+    "description": "You know your way around the dance floor.",
+    "action": "After you move, if you occupied a locker at the start of the turn, move again along any other path before interacting.",
+    "user": "KATE DENSON",
+    "order": 2,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "GUARDIAN",
+    "type": "SURVIVOR PERK",
+    "description": "You risk it all to help those in need.",
+    "action": "When the Killer enters your space, force the Killer to interact with you instead of taking any other action this turn. Discard this perk from play. (You can now access the perk it was covering).",
+    "user": "GENERAL",
+    "order": 3,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 2,
+    "name": "D\u00c9J\u00c0 VU",
+    "type": "SURVIVOR PERK",
+    "description": "Paranoia paired with the horror of failure drives you to avoid repeating the same mistakes.",
+    "action": "When the Killer damages a generator in another space, interact with a generator in your space.",
+    "user": "GENERAL",
+    "order": 3,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 2,
+    "name": "APPRAISAL",
+    "type": "ELODIE RAKOTO PERK",
+    "description": "You have a careful eye that notices what many overlook.",
+    "action": "When another Survivor would discard an item, you gain it instead. If you have more than one item, discard until you only have one.",
+    "user": "ELODIE RAKOTO",
+    "order": 1,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "BOND",
+    "type": "DWIGHT FAIRFIELD PERK",
+    "description": "Shared experiences have formed a bond between you and friends.",
+    "action": "When another Survivor in your space or a connected space would perform a skill check, roll two skill check dice and keep either result instead.",
+    "user": "DWIGHT FAIRFIELD",
+    "order": 2,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "DARK SENSE",
+    "type": "SURVIVOR PERK",
+    "description": "You see through The Fog easier than others.",
+    "action": "When you enter a space with no props during your turn, move again along any other path before interacting (if you would interact).",
+    "user": "GENERAL",
+    "order": 3,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "SOLIDARITY",
+    "type": "JANE ROMERO PERK",
+    "description": "Sharing painful experiences has the power to heal.",
+    "action": "As an interaction, you may interact with another Survivor in a connected space to use the \"heal\" interaction on them.",
+    "user": "JANE ROMERO",
+    "order": 1,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "DISTORTION",
+    "type": "JEFF JOHANSEN PERK",
+    "description": "Your calm demeanor belies subtle cunning.",
+    "action": "After you move into the Killer's space during your turn, move again along any other path before interacting.",
+    "user": "JEFF JOHANSEN",
+    "order": 2,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "LIGHTWEIGHT",
+    "type": "SURVIVOR PERK",
+    "description": "Your tracks are hard to follow.",
+    "action": "At the end of the planning phase, discard a movement card and move along that card's path.",
+    "user": "GENERAL",
+    "order": 3,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 2,
+    "name": "AUTODIDACT",
+    "type": "ADAM FRANCIS PERK",
+    "description": "There's no limit to what you can achieve with hard work.",
+    "action": "When you or another Survivor in your space or a connected space rolls a success, change the result to a great success instead.",
+    "user": "ADAM FRANCIS",
+    "order": 1,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "FOGWISE",
+    "type": "VITTORIO TOSCANO PERK",
+    "description": "In your countless years in The Fog, you have seen it all, and when you are focused, you can remember most of it too.",
+    "action": "At the start of your turn, remove a breakable wall or pallet from a connected path. Place it on another connected path without any other component.",
+    "user": "VITTORIO TOSCANO",
+    "order": 1,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "URBAN EVASION",
+    "type": "NEA KARLSSON PERK",
+    "description": "Years of evading the cops taught you a thing or two about stealth.",
+    "action": "At the start of any Survivor turn, remove a breakable wall from play. Return it to play in the same path at the end of that Survivor turn.",
+    "user": "NEA KARLSSON",
+    "order": 1,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "NO ONE LEFT BEHIND",
+    "type": "SURVIVOR PERK",
+    "description": "It is inconceivable to leave someone behind.",
+    "action": "As an interaction, interact with an exit gate (even if it's not powered up) to allow any Survivor to move along any path.",
+    "user": "GENERAL",
+    "order": 3,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 2,
+    "name": "BUILT TO LAST",
+    "type": "FELIX RICHTER PERK",
+    "description": "You know how to get the most out of your tools.",
+    "action": "When you would discard an item after using it, keep it instead. You cannot use it again during this turn.",
+    "user": "FELIX RICHTER",
+    "order": 2,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 0,
+    "name": "VISIONARY",
+    "type": "FELIX RICHTER PERK",
+    "description": "You're remarkably focused on your means of escape.",
+    "action": "When you would reveal a prop, reveal a prop in a connected space instead.",
+    "user": "FELIX RICHTER",
+    "order": 1,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "STRENGTH IN SHADOWS",
+    "type": "SABLE WARD PERK",
+    "description": "A chance for renewed power down where danger calls home.",
+    "action": "At the start of your turn, choose a wounded Survivor without a sacrifice progress on their board. Add a sacrifice progress to their board and they become healthy.",
+    "user": "SABLE WARD",
+    "order": 1,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 0,
+    "name": "WEAVING SPIDERS",
+    "type": "SABLE WARD PERK",
+    "description": "The place where fear festers and terror treads is also where those with the gift can reach across the veil.",
+    "action": "As an interaction, all Survivors in your space may collectively pay 6 BP. If they do, add up to 3 progress to any face-up generator and the Killer gains a sacrifice progress.",
+    "user": "SABLE WARD",
+    "order": 2,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 0,
+    "name": "OVERCOME",
+    "type": "JONAH VASQUEZ PERK",
+    "description": "You have calculated how much energy you can risk to expend.",
+    "action": "At the end of your turn, if you are wounded, gain a BP.",
+    "user": "JONAH VASQUEZ",
+    "order": 1,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 2,
+    "name": "CORRECTIVE ACTION",
+    "type": "JONAH VASQUEZ PERK",
+    "description": "You quickly analyse problems and correct others' work when they make a mistake.",
+    "action": "When you or another Survivor in your space or a connected space rolls a \"4\", treat it as a great success instead.",
+    "user": "JONAH VASQUEZ",
+    "order": 2,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "SHADOW STEP",
+    "type": "MIKAELA REID PERK",
+    "description": "A Boon that conceals the truth.",
+    "action": "After moving along a path, place the Entity on that path. Players cannot move along that path.",
+    "user": "MIKAELA REID",
+    "order": 1,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 0,
+    "name": "HOPE",
+    "type": "SURVIVOR PERK",
+    "description": "The growing odds of a successful escape fill you with hope and give you wings.",
+    "action": "When a generator is completed, gain a BP.",
+    "user": "GENERAL",
+    "order": 3,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 0,
+    "name": "CIRCLE OF HEALING",
+    "type": "MIKAELA REID PERK",
+    "description": "A Boon that offers comfort amidst the terror.",
+    "action": "After you successfully cleanse a Hex Totem, instead of gaining BP, a Survivor becomes healthy.",
+    "user": "MIKAELA REID",
+    "order": 0,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 0,
+    "name": "BALANCED LANDING",
+    "type": "NEA KARLSSON PERK",
+    "description": "Your agility and cat-like reflexes are incomparable.",
+    "action": "Instead of interacting during your turn, move along any path, including against a one-way path, then gain a BP.",
+    "user": "NEA KARLSSON",
+    "order": 0,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 0,
+    "name": "COLLECTIVE STEALTH",
+    "type": "RENATO LYRA PERK",
+    "description": "When someone helps you out, you respond in kind.",
+    "action": "When another Survivor would interact in your space, they may interact with you instead. If they do, you move along any path, then that Survivor moves along any path.",
+    "user": "RENATO LYRA",
+    "order": 0,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 0,
+    "name": "WICKED",
+    "type": "SABLE WARD PERK",
+    "description": "They can try to hurt you. But you're not going down so easily.",
+    "action": "As an interaction, each Survivor gains a BP, then the Killer gains a sacrifice progress.",
+    "user": "SABLE WARD",
+    "order": 0,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 0,
+    "name": "POWER OF TWO",
+    "type": "THALYTA LYRA PERK",
+    "description": "It is hard to keep up with you, but it does not stop people from trying.",
+    "action": "When another Survivor would interact in your space, they may interact with you instead. If they do, the Killer gains a BP and that Survivor takes a Survivor bonus turn.",
+    "user": "THALYTA LYRA",
+    "order": 0,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "POTENTIAL ENERGY",
+    "type": "VITTORIO TOSCANO PERK",
+    "description": "Your arcane abilities have adapted to The Entity's Realm after centuries of wandering, granting you unprecedented control over its many devices.",
+    "action": "At the start of your turn, remove 1 progress from a generator in a connected space to add 1 progress to a generator in your space.",
+    "user": "VITTORIO TOSCANO",
+    "order": 0,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "BREAKOUT",
+    "type": "YUI KIMURA PERK",
+    "description": "You kick into high gear when someone is in trouble.",
+    "action": "At the start of your turn, move a wounded Survivor along any path.",
+    "user": "YUI KIMURA",
+    "order": 0,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "FAST TRACK",
+    "type": "YUN-JIN LEE PERK",
+    "description": "Sometimes the sacrifice of others is necessary to get ahead.",
+    "action": "After the turn when another Survivor is wounded or sacrificed, interact with a generator in your space.",
+    "user": "YUN-JIN LEE",
+    "order": 0,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 2,
+    "name": "RED HERRING",
+    "type": "ZARINA KASSIR PERK",
+    "description": "You've noticed that people pay attention to whatever makes the loudest noise.",
+    "action": "When the Killer would interact with you or another Survivor in your space, force them to interact with a generator in that space instead. If the generator had 2 progress, gain a BP.",
+    "user": "ZARINA KASSIR",
+    "order": 0,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 2,
+    "name": "SCAVENGER",
+    "type": "GABRIEL SOMA PERK",
+    "description": "Where others see junk, you see valuable improvised tools.",
+    "action": "At the start of your turn, discard your item to add a progress to a generator in your space.",
+    "user": "GABRIEL SOMA",
+    "order": 0,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 0,
+    "name": "OVERZEALOUS",
+    "type": "HADDIE KAUR PERK",
+    "description": "Fighting back against the Ravage motivates and inspires you.",
+    "action": "When you enter the Killer's space, gain a BP.",
+    "user": "HADDIE KAUR",
+    "order": 0,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "IRON WILL",
+    "type": "JAKE PARK PERK",
+    "description": "You can concentrate in order to push through any obstacle.",
+    "action": "When you or another Survivor in your space or a connected space rolls a failure, treat it as a success instead. The Killer still gains BP, however.",
+    "user": "JAKE PARK",
+    "order": 0,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "POISED",
+    "type": "JANE ROMERO PERK",
+    "description": "Achieving goals boosts your confidence.",
+    "action": "When you or another Survivor rolls a great success during a skill check on a Survivor turn, that Survivor takes a Survivor bonus turn.",
+    "user": "JANE ROMERO",
+    "order": 0,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "BREAKDOWN",
+    "type": "JEFF JOHANSEN PERK",
+    "description": "You see the potential in things others might toss away.",
+    "action": "After you sabotage an occupied hook or the hook you are on is sabotaged by another Survivor, roll the danger die. On a success, the Killer loses a sacrifice progress.",
+    "user": "JEFF JOHANSEN",
+    "order": 0,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 0,
+    "name": "EXPONENTIAL",
+    "type": "JONAH VASQUEZ PERK",
+    "description": "When it seems like your number is up, you consider ways to recalculate the odds.",
+    "action": "After you successfully cleanse a Hex Totem, instead of gaining BP, a sacrificed Survivor moves along any path. They are no longer sacrificed. (This does not count as sabotaging the hook.)",
+    "user": "JONAH VASQUEZ",
+    "order": 0,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "WINDOWS OF OPPORTUNITY",
+    "type": "KATE DENSON PERK",
+    "description": "You see opportunities that others might have missed.",
+    "action": "You may interact with a survival or altruism prop in a connected space. If that prop was a locker, move into that space.",
+    "user": "KATE DENSON",
+    "order": 0,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "SPRINT BURST",
+    "type": "MEG THOMAS PERK",
+    "description": "When running, you're hard to catch.",
+    "action": "After you move with your movement card, move again along any other path.",
+    "user": "MEG THOMAS",
+    "order": 0,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 2,
+    "name": "DIVERSION",
+    "type": "ADAM FRANCIS PERK",
+    "description": "You are willing to risk life and limb to give your friends a few precious seconds.",
+    "action": "As an interaction, interact with the Killer to move them along any path. The Killer gains a BP.",
+    "user": "ADAM FRANCIS",
+    "order": 0,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "BOTANY KNOWLEDGE",
+    "type": "CLAUDETTE MOREL PERK",
+    "description": "You can transform common plants into healing tinctures.",
+    "action": "Before or after moving during your turn, roll the danger die. On a success, another Survivor in your space becomes healthy. You can still interact this turn.",
+    "user": "CLAUDETTE MOREL",
+    "order": 0,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "NO MITHER",
+    "type": "DAVID KING PERK",
+    "description": "Go on out, kid, it's just a scratch.",
+    "action": "When the Killer interacts with a healthy Survivor in your space, roll the danger die. On a success, that Survivor remains healthy and the Killer gains a BP.",
+    "user": "DAVID KING",
+    "order": 0,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "PROVE THYSELF",
+    "type": "DWIGHT FAIRFIELD PERK",
+    "description": "You inspire others around you with positive peer pressure.",
+    "action": "When you would interact, another Survivor in your space or a connected space interacts instead.",
+    "user": "DWIGHT FAIRFIELD",
+    "order": 0,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 2,
+    "name": "POWER STRUGGLE",
+    "type": "ELODIE RAKOTO PERK",
+    "description": "You've never given up and you're not about to start now.",
+    "action": "As an interaction, interact with the Killer to reveal their first set movement card. They cannot interact after moving with their first card. The Killer gains 2 BP.",
+    "user": "ELODIE RAKOTO",
+    "order": 0,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "DESPERATE MEASURES",
+    "type": "FELIX RICHTER PERK",
+    "description": "You refuse to fail, even during your darkest hour.",
+    "action": "After performing your first interaction, interact again. The second interaction must target a survival prop.",
+    "user": "FELIX RICHTER",
+    "order": 0,
+    "player": "Survivor"
+  },
+  {
+    "blood_point_cost": 1,
+    "name": "PREMONITION",
+    "type": "SURVIVOR PERK",
+    "description": "Your have the undeniable capability to sense danger.",
+    "action": "When the Killer enters your space, before they interact, interact with a crow in your space.",
+    "user": "GENERAL",
+    "order": 3,
+    "player": "Survivor"
+  }
+]
