@@ -1,0 +1,8 @@
+<!DOCTYPE html>
+<meta charset="utf-8">
+<script>
+  fetch("./Perks_Killers.json")
+    .then(r => r.json())
+    .then(data => console.log(data))
+    .catch(err => console.error(err));
+</script>
